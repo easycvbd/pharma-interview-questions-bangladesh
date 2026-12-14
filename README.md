@@ -1,52 +1,40 @@
-# 💊 Pharma Interview Questions Bangladesh | ফার্মা ইন্টারভিউ প্রশ্ন
+# Pharma Interview Questions Bangladesh — ফার্মা ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+ফার্মাসিউটিক্যাল শিল্পের ভাইভায় **GMP, QC, QA, validation** আর **ওষুধ নিবন্ধন**-এর মৌলিক ধারণা থেকে প্রশ্ন আসেই। এই পেজে **pharmaceutical viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Pharma Interview Questions Bangladesh** by **Easy CV BD** helps pharmaceutical job seekers prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ pharma প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/pharma-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**ফার্মা ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড ফার্মাসিউটিক্যাল চাকরিপ্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. What is GMP and why is it important in pharma?
+2. How do you maintain quality in production?
+3. What do you know about drug registration in Bangladesh?
+4. How do you handle a quality deviation?
+5. Why do you want to join the pharmaceutical industry?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| 💊 Live Pharma Interview Questions | https://easycvbd.com/interview-question-generator/pharma-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **GMP** — ভালো উৎপাদন পদ্ধতি, পরিচ্ছন্নতা ও ডকুমেন্টেশন
+- **QC ও QA** — মান পরীক্ষা, মান নিশ্চিতকরণ ও deviation সামলানো
+- **Validation** — প্রক্রিয়া ও যন্ত্রের যোগ্যতা যাচাইয়ের ধারণা
+- **ওষুধ নিবন্ধন** — DGDA-র ভূমিকা ও নিবন্ধনের ধাপ
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | What is GMP and why is it important in pharma? | GMP কী এবং ফার্মায় কেন গুরুত্বপূর্ণ? |
-| 2 | How do you maintain quality in production? | উৎপাদনে মান কীভাবে বজায় রাখেন? |
-| 3 | What do you know about drug registration in Bangladesh? | বাংলাদেশে ওষুধ নিবন্ধন সম্পর্কে কী জানেন? |
-| 4 | How do you handle a quality deviation? | মানের বিচ্যুতি কীভাবে সামলান? |
-| 5 | Why do you want to join the pharmaceutical industry? | কেন ফার্মাসিউটিক্যাল শিল্পে যোগ দিতে চান? |
+- GMP, QC, QA ও validation-এর মৌলিক বিষয় রিভিশন দিন
+- শিক্ষাগত সার্টিফিকেট ও পরিপাটি CV নিন
+- শৃঙ্খলা ও খুঁটিনাটিতে মনোযোগের উদাহরণ দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise GMP, QC, QA, and validation basics. | GMP, QC, QA ও ভ্যালিডেশনের মৌলিক রিভিশন দিন। |
-| Carry academic certificates and a neat CV. | শিক্ষাগত সার্টিফিকেট ও পরিপাটি CV নিন। |
-| Show discipline and attention to detail. | শৃঙ্খলা ও খুঁটিনাটিতে মনোযোগ দেখান। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ pharma category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[Pharmacist CV Format](https://github.com/easycvbd/pharmacist-cv-format-bangladesh) দেখে [CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে নিন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-pharma interview questions bangladesh, pharmaceutical viva bd, pharma job interview, ফার্মা ইন্টারভিউ প্রশ্ন, ফার্মাসিউটিক্যাল ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — pharma interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
